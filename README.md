@@ -1,0 +1,2 @@
+# AI-Powered-Automated-Website-Builder
+Manyindividualsandsmallbusinesseswanttocreatewebsites,buttherewasno simpleplatformwhereuserscouldgenerateacompletewebsitewithouttechnicalknowledgeatone place,sodevelopedanAI-basedWebsiteBuilder.
